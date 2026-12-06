@@ -1,0 +1,11 @@
+-- requirements 
+--The merchandising team needs a report showing the top 3 most rented films within each category in Pagila, 
+-- along with how much each film contributes to its category's total rental volume.
+-- Business Rules & Output Contract:
+-- Output columns: category_name, film_title, total_rentals, category_rank, category_share_pct.
+-- Tie-breaking rule: If multiple films tie in rental count within a category, 
+-- they must share the same rank without skipping subsequent rank numbers, and all tied films within the top 3 ranks must be included.
+-- Share calculation: category_share_pct must represent the percentage of the entire category's total rentals that this specific film accounts for, rounded to 2 decimal places.
+-- Filtering: Return only films in the top 3 ranks of their respective category.
+-- Sorting: Order by category_name ASC, category_rank ASC, and film_title ASC
+-- ------------------------------------------------------------------------------------------------------------------------------------------------------------------------
