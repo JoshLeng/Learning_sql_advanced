@@ -1,0 +1,8 @@
+--Context:The finance leadership team wants to track monthly revenue performance across stores in Pagila 
+--and see how each store's revenue grew or declined compared to its immediately preceding active month.Architecture
+--Business Rules & Output Contract:Output columns: store_id, revenue_month, monthly_revenue, prev_month_revenue, mom_growth_pct.Time granularity: 
+--revenue_month must represent the first day of the payment month as a DATE (e.g., 2007-02-01), based on payment.payment_date.Store attribution:
+--Link each payment to its store via the rental's inventory item (payment $\rightarrow$ rental $\rightarrow$ inventory).Growth calculation:
+--mom_growth_pct must calculate the percentage change from prev_month_revenue to monthly_revenue, rounded to 2 decimal places. 
+--For a store's very first active month (where there is no previous month), both prev_month_revenue and mom_growth_pct must be NULL.Formatting:
+--Round monthly_revenue and prev_month_revenue to 2 decimal places.Sorting: Order by store_id ASC, revenue_month ASC.
