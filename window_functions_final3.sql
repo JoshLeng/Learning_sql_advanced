@@ -1,0 +1,2 @@
+--We want to find the top 3 highest-grossing movie categories for each store (store_id). Show the store ID, category name, 
+--total cumulative revenue for that category in that store, and its rank (1, 2, or 3)—only returning the top 3 per store.
