@@ -1,0 +1,3 @@
+--For each store (store_id) and month, we want to see how much revenue it brought in that month (monthly_revenue) 
+--and its running total up to that point within the same store (running_total_revenue). We also need each store's all-time revenue 
+--(store_total_revenue) so the final SELECT can show what share of the total each month makes up
