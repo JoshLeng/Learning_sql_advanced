@@ -1,0 +1,5 @@
+-- Monthly revenue per store in Pagila shows sharp spikes and drops. For each store (store_id) and each month, 
+-- we want to see its monthly_revenue alongside its 3-month moving average (moving_avg_3m), 
+--which includes the current month and the two preceding months within the same store. Additionally,
+-- we want the final SELECT statement to display the dollar difference between the monthly revenue and this moving average (diff_vs_avg),
+--rounding all calculations to two decimal places.
